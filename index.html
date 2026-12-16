@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#f1e7d5" />
+<title>Le Miu Café — Al-Hazm, Doha</title>
+<meta name="description" content="A quiet luxury coffee house inside Al-Hazm, Doha. V60 specialty, Kavoholik beans, Al-Bidaa vessels, and cakes baked in-house. Established 2021." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Italianno&family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500&display=swap" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Preload / intro veil -->
+<div class="veil" aria-hidden="true">
+  <div class="veil__mark">
+    <span class="veil__est">est</span>
+    <span class="veil__le">le</span>
+    <span class="veil__miu">miu</span>
+    <span class="veil__20">21</span>
+    <span class="veil__cafe">café</span>
+  </div>
+</div>
+
+<!-- Top nav -->
+<header class="nav" data-nav>
+  <a class="nav__mark" href="#top" aria-label="Le Miu Café" dir="ltr">
+    <span class="mark">
+      <span class="mark__est">est</span>
+      <span class="mark__le">le</span>
+      <span class="mark__miu">miu</span>
+      <span class="mark__20">21</span>
+      <span class="mark__cafe">café</span>
+    </span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#place" data-i18n="nav.place">Place</a>
+    <a href="#craft" data-i18n="nav.craft">Craft</a>
+    <a href="#signature" data-i18n="nav.signature">Signature</a>
+    <a href="#menu" data-i18n="nav.menu">Menu</a>
+    <a href="#visit" data-i18n="nav.visit">Visit</a>
+  </nav>
+  <div class="nav__right" dir="ltr">
+    <button class="lang" data-lang-toggle aria-label="Toggle language">
+      <span class="lang__opt" data-lang-for="en">EN</span>
+      <span class="lang__div" aria-hidden="true"></span>
+      <span class="lang__opt lang__opt--ar" data-lang-for="ar">ع</span>
+    </button>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" data-reveal>
+  <div class="hero__image">
+    <img src="photos/hero-pour.jpg" alt="Pour-over coffee being served on marble among pale stone columns" loading="eager" fetchpriority="high" data-zoom />
+    <span class="hero__scrim"></span>
+  </div>
+  <div class="hero__center">
+    <span class="eyebrow hero__eyebrow" data-i18n="hero.eyebrow">Al-Hazm · Doha · Qatar</span>
+    <h1 class="hero__wordmark" dir="ltr">
+      <span class="hero__le">Le</span>
+      <span class="hero__miu"><em>Miu</em></span>
+      <span class="hero__cafe">Café</span>
+    </h1>
+    <span class="hero__est" data-i18n="hero.est">Established 2021 · Five Years of Quiet Excellence</span>
+  </div>
+  <div class="hero__scroll">
+    <span class="hero__scroll-line"></span>
+    <span class="hero__scroll-word" data-i18n="hero.scroll">scroll</span>
+  </div>
+</section>
+
+<!-- ESSENCE -->
+<section class="essence" data-reveal>
+  <span class="eyebrow" data-i18n="eyebrow.essence">I · Essence</span>
+  <p class="essence__lede" data-i18n="essence.body">
+    A house of <em>quiet luxury</em>, where coffee is considered a craft
+    and stillness is the truest hospitality. Beans chosen with intention,
+    cakes baked entirely in-house, and hours measured by the rhythm of
+    the pour.
+  </p>
+</section>
+
+<!-- PLACE -->
+<section class="place" id="place" data-reveal>
+  <div class="place__frame">
+    <img src="photos/place-cup.jpg" alt="An Al-Bidaa porcelain cup at rest on veined marble" loading="lazy" />
+  </div>
+  <div class="place__text">
+    <span class="eyebrow" data-i18n="eyebrow.place">II · Place</span>
+    <h2 class="section-title" data-i18n="place.title">
+      A <em>quiet</em> address<br />in Al-Hazm.
+    </h2>
+    <p data-i18n="place.body">
+      Set inside Al-Hazm — one of Doha's most luxurious malls — Le Miu
+      Café is an address of pause amid polished stone and soft Gulf
+      light. Here, the afternoon slows, and each cup is lifted with a
+      sense of ceremony.
+    </p>
+    <p class="place__meta" data-i18n="place.meta">
+      Al-Hazm, Al Markhiya Street<br />
+      Doha · State of Qatar
+    </p>
+  </div>
+</section>
+
+<!-- CRAFT — signature scroll moment -->
+<section class="craft" id="craft" data-reveal>
+  <span class="eyebrow craft__eyebrow" data-i18n="eyebrow.craft">III · Craft</span>
+  <div class="craft__image">
+    <img src="photos/craft-tea-pour.jpg" alt="Tea poured from a porcelain spout into a gilded Al-Bidaa cup on marble" loading="lazy" data-zoom-soft />
+  </div>
+  <figure class="craft__caption">
+    <span class="gold-line" aria-hidden="true"></span>
+    <blockquote class="craft__script" data-script-reveal data-i18n="craft.script">
+      slowly, softly, savoured.
+    </blockquote>
+    <figcaption data-i18n="craft.body">
+      Beans imported from Kavoholik and brewed by V60 — a house
+      specialty — poured by a head barista of more than twenty years
+      into hand-painted Al-Bidaa vessels. A ritual kept with care, five
+      years and counting.
+    </figcaption>
+  </figure>
+</section>
+
+<!-- SIGNATURE — product triptych -->
+<section class="signature" id="signature" data-reveal>
+  <header class="signature__head">
+    <span class="eyebrow" data-i18n="eyebrow.signature">IV · Signature</span>
+    <h2 class="section-title" data-i18n="signature.title">The <em>house</em> selection.</h2>
+  </header>
+
+  <article class="card" data-reveal>
+    <div class="card__image">
+      <img src="photos/signature-bean.jpg" alt="Signature chocolate cake shaped as a coffee bean on a gold-rimmed plate" loading="lazy" />
+    </div>
+    <div class="card__meta">
+      <span class="card__num">N° 01</span>
+      <h3 data-i18n="card.1.title">The Signature Chocolate</h3>
+      <p data-i18n="card.1.body">The house that made us — a coffee bean cast in dark chocolate, with ganache, hazelnut praline and a whisper of vanilla. Baked in-house, served with ceremony.</p>
+    </div>
+  </article>
+
+  <article class="card" data-reveal>
+    <div class="card__image">
+      <img src="photos/iced-bar.jpg" alt="Two branded glassware cups, one berry-hibiscus, one iced latte" loading="lazy" />
+    </div>
+    <div class="card__meta">
+      <span class="card__num">N° 02</span>
+      <h3 data-i18n="card.2.title">Cold Iced Bar</h3>
+      <p data-i18n="card.2.body">Single-origin Kavoholik espresso drawn over ice with oat or whole milk, alongside our hibiscus infusion — served in signature glassware.</p>
+    </div>
+  </article>
+
+  <article class="card" data-reveal>
+    <div class="card__image">
+      <img src="photos/date-cake.jpg" alt="Sticky date cake with vanilla ice cream and caramel on a gold-rimmed plate" loading="lazy" />
+    </div>
+    <div class="card__meta">
+      <span class="card__num">N° 03</span>
+      <h3 data-i18n="card.3.title">Date &amp; Walnut</h3>
+      <p data-i18n="card.3.body">A warm date cake finished with walnut praline, vanilla cream and a pour of house toffee — all cakes baked in our own kitchen.</p>
+    </div>
+  </article>
+
+  <article class="card" data-reveal>
+    <div class="card__image">
+      <img src="photos/rose-heart-curtain.jpg" alt="The Chocolaty Rose Heart, a rose-shaped dessert, held out from behind a velvet curtain" loading="lazy" />
+    </div>
+    <div class="card__meta">
+      <span class="card__num" data-i18n="card.4.num">N° 04 · New</span>
+      <h3 data-i18n="card.4.title">Chocolaty Rose Heart</h3>
+      <p data-i18n="card.4.body">New this season — a heart of chocolate shaped like a rose in bloom.</p>
+    </div>
+  </article>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu" data-reveal>
+  <header class="menu__head">
+    <span class="eyebrow" data-i18n="eyebrow.menu">V · Menu</span>
+    <h2 class="section-title" data-i18n="menu.title">A considered <em>carte</em>.</h2>
+    <p class="menu__lede" data-i18n="menu.lede">Curated in short, refined chapters — each item prepared to order in our Al-Bidaa house service.</p>
+    <button class="menu__open-btn" type="button" data-menu-list-toggle aria-expanded="false" aria-controls="menu-items">
+      <span class="menu__open-btn-line" aria-hidden="true"></span>
+      <span class="menu__open-btn-label" data-i18n="menu.view">View Menu</span>
+      <span class="menu__open-btn-line" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <div class="menu__items" id="menu-items" data-menu-list hidden>
+
+  <div class="menu__grid">
+
+    <div class="menu__col">
+      <h3 class="menu__category" data-i18n="menu.cat.brewing">Brewing</h3>
+      <ul class="menu__list">
+        <li><span data-i18n="item.v60">V&#8209;60</span><span class="dots"></span><span>39</span></li>
+        <li><span data-i18n="item.chemex">Chemex</span><span class="dots"></span><span>39</span></li>
+        <li><span data-i18n="item.frenchpress">French Press</span><span class="dots"></span><span>39</span></li>
+        <li><span data-i18n="item.aeropress">Aero Press</span><span class="dots"></span><span>39</span></li>
+        <li><span data-i18n="item.gesha">Gesha <em class="menu__note-inline">(Limited)</em></span><span class="dots"></span><span>49</span></li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h3 class="menu__category" data-i18n="menu.cat.coffee">Coffee</h3>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.milk">Milk Base</span> <span class="menu__sub-tag" data-i18n="menu.sub.hotcold">Hot · Cold</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.piccolo">Piccolo</span><span class="dots"></span><span>30</span></li>
+        <li><span data-i18n="item.cortado">Cortado</span><span class="dots"></span><span>30</span></li>
+        <li><span data-i18n="item.flatwhite">Flat White</span><span class="dots"></span><span>30</span></li>
+        <li><span data-i18n="item.cappuccino">Cappuccino</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.latte">Latte</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.lemiusig">Le Miu Signature</span><span class="dots"></span><span>40</span></li>
+        <li><span data-i18n="item.spanishlatte">Spanish Latte</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.spanishfrappe">Spanish Frappe</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.chai">Chai Tea Latte</span><span class="dots"></span><span>42</span></li>
+      </ul>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.espresso">Espresso</span> <span class="menu__sub-tag" data-i18n="menu.sub.hotcold">Hot · Cold</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.singleesp">Single Espresso</span><span class="dots"></span><span>24</span></li>
+        <li><span data-i18n="item.doubleesp">Double Espresso</span><span class="dots"></span><span>28</span></li>
+        <li><span data-i18n="item.esptonic">Espresso Tonic</span><span class="dots"></span><span>30</span></li>
+        <li><span data-i18n="item.americano">Americano</span><span class="dots"></span><span>28</span></li>
+      </ul>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.turkish">Turkish Coffee</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.turktrad">Traditional</span><span class="dots"></span><span>30</span></li>
+        <li><span data-i18n="item.turkmilk">With Milk</span><span class="dots"></span><span>35</span></li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h3 class="menu__category" data-i18n="menu.cat.tea">Tea</h3>
+      <ul class="menu__list">
+        <li><span data-i18n="item.tea.jasminegreen">Jasmine Green Tea</span><span class="dots"></span><span>40</span></li>
+        <li><span data-i18n="item.tea.englishbreakfast">English Breakfast Tea</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.tea.jasminewhite">Jasmine White Tea</span><span class="dots"></span><span>40</span></li>
+        <li><span data-i18n="item.tea.moroccan">Moroccan Mint Green Tea</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.tea.lavender">Lavender White Tea</span><span class="dots"></span><span>40</span></li>
+        <li><span data-i18n="item.tea.ginger">Ginger Green Tea</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.tea.saffron">Royal Saffron Tea</span><span class="dots"></span><span>40</span></li>
+        <li><span data-i18n="item.tea.chamomile">Chamomile Green Tea</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.tea.wildrose">Wild Rose Green Tea <em class="menu__note-inline">(Detox)</em></span><span class="dots"></span><span>35</span></li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h3 class="menu__category" data-i18n="menu.cat.drinks">Drinks</h3>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.cold">Cold</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.drink.lemiuiced">Le Miu Iced Tea</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.drink.peariced">Pear Iced Tea</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.drink.peachiced">Peach Iced Tea</span><span class="dots"></span><span>35</span></li>
+      </ul>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.noncoffee">Non-Coffee</span> <span class="menu__sub-tag" data-i18n="menu.sub.hotcold">Hot · Cold</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.hotchoc">Hot Chocolate</span><span class="dots"></span><span>39</span></li>
+        <li><span data-i18n="item.hibiscus">Hibiscus</span><span class="dots"></span><span>35</span></li>
+        <li><span data-i18n="item.orangejuice">Orange Juice</span><span class="dots"></span><span>35</span></li>
+      </ul>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.soft">Soft</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.stillwater">Still Water</span><span class="dots"></span><span>18</span></li>
+        <li><span data-i18n="item.sparklingwater">Sparkling Water</span><span class="dots"></span><span>25</span></li>
+      </ul>
+
+      <h4 class="menu__sub"><span data-i18n="menu.sub.extras">Extras</span></h4>
+      <ul class="menu__list">
+        <li><span data-i18n="item.extra.chocsauce">Chocolate Sauce</span><span class="dots"></span><span>7</span></li>
+        <li><span data-i18n="item.extra.icecream">Ice Cream Scoop</span><span class="dots"></span><span>10</span></li>
+        <li><span data-i18n="item.extra.coffeeshot">Coffee Shot</span><span class="dots"></span><span>12</span></li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h3 class="menu__category" data-i18n="menu.cat.sandwiches">Sandwiches</h3>
+      <ul class="menu__list">
+        <li><span data-i18n="item.philly">Philly Steak</span><span class="dots"></span><span>60</span></li>
+        <li><span data-i18n="item.shawarma">Chicken Shawarma</span><span class="dots"></span><span>55</span></li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h3 class="menu__category" data-i18n="menu.cat.desserts">Desserts</h3>
+      <ul class="menu__list">
+        <li><span data-i18n="item.dessert.classic">Le Miu Signature &mdash; Classic</span><span class="dots"></span><span>55</span></li>
+        <li><span data-i18n="item.dessert.lotus">Le Miu Signature &mdash; Lotus</span><span class="dots"></span><span>55</span></li>
+        <li><span data-i18n="item.dessert.pistachio">Le Miu Signature &mdash; Pistachio</span><span class="dots"></span><span>55</span></li>
+        <li><span data-i18n="item.dessert.roseheart">Chocolaty Rose Heart <em class="menu__note-inline">(New)</em></span><span class="dots"></span><span>48</span></li>
+        <li><span data-i18n="item.dessert.tiramisu">Tiramisu Bean</span><span class="dots"></span><span>45</span></li>
+        <li><span data-i18n="item.dessert.cremebrulee">Crème Brûlée Cheesecake</span><span class="dots"></span><span>58</span></li>
+        <li><span data-i18n="item.dessert.medovik">Medovik <em class="menu__note-inline">(Honey Cake)</em></span><span class="dots"></span><span>55</span></li>
+        <li><span data-i18n="item.dessert.datecake">Date Cake</span><span class="dots"></span><span>55</span></li>
+        <li><span data-i18n="item.dessert.sansebastian">San Sebastian Cheesecake</span><span class="dots"></span><span>60</span></li>
+        <li><span data-i18n="item.dessert.classiccheese">Classic Cheesecake</span><span class="dots"></span><span>42</span></li>
+        <li><span data-i18n="item.dessert.frtoast">French Toast</span><span class="dots"></span><span>85</span></li>
+        <li><span data-i18n="item.dessert.bananabread">Banana Bread</span><span class="dots"></span><span>37</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <p class="menu__note" data-i18n="menu.note">Prices in QAR · Service included · Ask our team about today's single origin.</p>
+
+  </div>
+</section>
+
+<!-- GLIMPSE — gallery -->
+<section class="gallery" id="glimpse" data-reveal>
+  <header class="gallery__head">
+    <span class="eyebrow" data-i18n="eyebrow.gallery">VI · Glimpse</span>
+    <h2 class="section-title" data-i18n="gallery.title">An afternoon, <em>in moments</em>.</h2>
+  </header>
+  <div class="gallery__grid">
+    <figure class="gallery__cell"><img src="photos/cups-from-above.jpg" alt="Gilded Al-Bidaa cups of coffee and tea seen from above on marble" loading="lazy" /></figure>
+    <figure class="gallery__cell"><img src="photos/latte-art.jpg" alt="A cappuccino with heart latte art in a hand-painted cup" loading="lazy" /></figure>
+    <figure class="gallery__cell"><img src="photos/pistachio-pour.jpg" alt="Chocolate poured over the pistachio signature dessert" loading="lazy" /></figure>
+    <figure class="gallery__cell"><img src="photos/v60-table.jpg" alt="A V60 server and cup on a marble table by the lounge chairs" loading="lazy" /></figure>
+    <figure class="gallery__cell"><img src="photos/teapot-pour.jpg" alt="Tea poured from a painted porcelain pot" loading="lazy" /></figure>
+    <figure class="gallery__cell"><img src="photos/rose-heart-table.jpg" alt="The Chocolaty Rose Heart on a table in the café" loading="lazy" /></figure>
+    <figure class="gallery__cell gallery__cell--wide"><img src="photos/table-spread.jpg" alt="A table set with desserts, honey cake and cups of coffee" loading="lazy" /></figure>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values" data-reveal>
+  <span class="eyebrow" data-i18n="eyebrow.values">VII · House</span>
+  <div class="values__row">
+    <div class="values__item"><em data-i18n="values.est.label">Est.</em><span data-i18n="values.est.value">2021</span></div>
+    <span class="values__sep" aria-hidden="true"></span>
+    <div class="values__item"><em data-i18n="values.method.label">Method</em><span data-i18n="values.method.value">V60 · Slow Coffee</span></div>
+    <span class="values__sep" aria-hidden="true"></span>
+    <div class="values__item"><em data-i18n="values.beans.label">Beans</em><span data-i18n="values.beans.value">Kavoholik · Imported</span></div>
+    <span class="values__sep" aria-hidden="true"></span>
+    <div class="values__item"><em data-i18n="values.vessels.label">Vessels</em><span data-i18n="values.vessels.value">Al-Bidaa Porcelain</span></div>
+    <span class="values__sep" aria-hidden="true"></span>
+    <div class="values__item"><em data-i18n="values.barista.label">Barista</em><span data-i18n="values.barista.value">20 Years at the Bar</span></div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" data-reveal>
+  <div class="visit__inner">
+    <span class="eyebrow" data-i18n="eyebrow.visit">VIII · Visit</span>
+    <h2 class="section-title visit__title" data-i18n="visit.title">An <em>afternoon</em> awaits.</h2>
+
+    <div class="visit__cols">
+      <div>
+        <span class="visit__label" data-i18n="visit.phone">Phone</span>
+        <p dir="ltr"><a href="tel:+97450555869">+974 5055 5869</a></p>
+      </div>
+      <div>
+        <span class="visit__label" data-i18n="visit.email">Email</span>
+        <p dir="ltr"><a href="mailto:le.miu@outlook.com">le.miu@outlook.com</a></p>
+      </div>
+      <div>
+        <span class="visit__label" data-i18n="visit.hours">Hours</span>
+        <p data-i18n="visit.hours.value">5:00 pm &ndash; 12:00 am</p>
+      </div>
+      <div>
+        <span class="visit__label" data-i18n="visit.address">Address</span>
+        <p><a href="https://maps.app.goo.gl/4oTwnSkxzPJ681qN9" target="_blank" rel="noopener" data-i18n="visit.address.value">Al-Hazm<br />Al Markhiya Street<br />Doha · Qatar</a></p>
+      </div>
+      <div>
+        <span class="visit__label" data-i18n="visit.instagram">Instagram</span>
+        <p dir="ltr"><a href="https://instagram.com/Lemiu.qa" target="_blank" rel="noopener">@Lemiu.qa</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span class="foot__mark" dir="ltr">
+    <span class="mark">
+      <span class="mark__est">est</span>
+      <span class="mark__le">le</span>
+      <span class="mark__miu">miu</span>
+      <span class="mark__20">21</span>
+      <span class="mark__cafe">café</span>
+    </span>
+  </span>
+  <span class="foot__line"></span>
+  <p class="foot__copy" data-i18n="foot.copy">© Le Miu Café · Al-Hazm, Doha · A house of quiet luxury since 2021.</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
